@@ -7,5 +7,5 @@ Welcome to the assessment wiki!
 
 あなたの名前を入力して診断するボタンを押してください。
 
-## 診断結果
+## [診断結果](Results)
 [こちら](Results)
