@@ -1,6 +1,6 @@
 Welcome to the assessment wiki!
 # あなたのいいところ診断について
-### こちらのリンクから遊べます。
+### <i>こちらのリンクから遊べます。</i>
 (https://b1ancuito.github.io/assessment/assessment.html)
 
 ## 使い方
